@@ -1,0 +1,6 @@
+*.out
+*.vcd
+*.vvp
+*.svg
+*.json
+obj_dir/
